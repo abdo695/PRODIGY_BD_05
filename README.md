@@ -17,7 +17,7 @@ A full admin panel created to perform all CRUD operations for managing hotel roo
 - Eloquent ORM
 - Blade Templates
 - Database Migration/Seeding
-- Authentication
+- Jwt API
 
 ## Demo
 
